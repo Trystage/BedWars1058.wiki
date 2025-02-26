@@ -8,3 +8,4 @@
 ### feature:
 1. i have added a feature of insert item into chest/enderchest
 2. you will see theres still color of after the item price on shop,thats normal,if you don't like it,use iron as currency
+3. if you set `keepinventory = true`, player will keep half of his xplevel on respawn.
